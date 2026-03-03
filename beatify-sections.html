@@ -1,0 +1,1072 @@
+<!-- =============================================
+     BEATIFY - TODAS LAS SECCIONES (sin header/footer)
+     Listo para pegar en WordPress (editor HTML / bloque HTML personalizado)
+     ============================================= -->
+
+<style>
+  /* ── RESET & BASE ── */
+  .beatify-wrap * {
+    margin: 0; padding: 0; box-sizing: border-box;
+  }
+  .beatify-wrap {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: #0d0d0f;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+
+  /* Google Fonts */
+  @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+
+  .beatify-wrap {
+    font-family: 'Inter', sans-serif;
+  }
+  .beatify-wrap h1,
+  .beatify-wrap h2,
+  .beatify-wrap h3,
+  .beatify-wrap h4 {
+    font-family: 'Syne', sans-serif;
+  }
+
+  /* ── VARIABLES ── */
+  .beatify-wrap {
+    --pink: #e8467c;
+    --purple: #9b5de5;
+    --orange: #f4845f;
+    --teal: #4ecdc4;
+    --bg: #0d0d0f;
+    --bg2: #141418;
+    --bg3: #1a1a20;
+    --card: #18181e;
+    --border: rgba(255,255,255,0.07);
+    --text-muted: rgba(255,255,255,0.45);
+    --text-soft: rgba(255,255,255,0.7);
+  }
+
+  /* ── HERO SECTION ── */
+  .bfy-hero {
+    background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(155,93,229,0.35) 0%, transparent 70%),
+                radial-gradient(ellipse 60% 40% at 80% 60%, rgba(232,70,124,0.2) 0%, transparent 60%),
+                #0d0d0f;
+    padding: 100px 20px 80px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .bfy-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z' fill='rgba(255,255,255,0.02)' fill-rule='evenodd'/%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+
+  /* Waveform decorative bg */
+  .bfy-hero-wave {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 180px;
+    opacity: 0.15;
+    pointer-events: none;
+  }
+
+  .bfy-avatar {
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--purple), var(--pink));
+    margin: 0 auto 20px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 24px;
+    box-shadow: 0 0 30px rgba(155,93,229,0.5);
+  }
+  .bfy-hero h1 {
+    font-size: clamp(52px, 8vw, 88px);
+    font-weight: 800;
+    background: linear-gradient(135deg, #fff 30%, var(--purple) 70%, var(--pink));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    line-height: 1;
+    margin-bottom: 12px;
+  }
+  .bfy-hero-sub {
+    font-size: 16px;
+    color: var(--text-soft);
+    margin-bottom: 6px;
+    letter-spacing: 0.3px;
+  }
+  .bfy-hero-sub2 {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 36px;
+  }
+  .bfy-hero-sub2 span { color: var(--purple); }
+  .bfy-hero-sub2 span + span { color: var(--pink); }
+
+  .bfy-btn-group {
+    display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+    margin-bottom: 56px;
+  }
+  .bfy-btn-primary {
+    background: linear-gradient(135deg, var(--pink), var(--purple));
+    color: #fff;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(232,70,124,0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+    font-family: 'Inter', sans-serif;
+  }
+  .bfy-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 28px rgba(232,70,124,0.55);
+  }
+  .bfy-btn-secondary {
+    background: rgba(255,255,255,0.06);
+    color: #fff;
+    border: 1px solid var(--border);
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-family: 'Inter', sans-serif;
+  }
+  .bfy-btn-secondary:hover { background: rgba(255,255,255,0.11); }
+
+  .bfy-features-row {
+    display: flex; gap: 32px; justify-content: center; flex-wrap: wrap;
+    margin-bottom: 28px;
+  }
+  .bfy-feat-item {
+    display: flex; flex-direction: column; align-items: center; gap: 6px;
+    font-size: 12px; color: var(--text-muted);
+  }
+  .bfy-feat-item .bfy-feat-icon {
+    width: 36px; height: 36px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px;
+  }
+
+  .bfy-tags-row {
+    display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;
+  }
+  .bfy-tag {
+    padding: 5px 14px;
+    border-radius: 50px;
+    font-size: 12px;
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+    background: rgba(255,255,255,0.03);
+  }
+  .bfy-tag.active {
+    border-color: rgba(155,93,229,0.5);
+    color: var(--purple);
+    background: rgba(155,93,229,0.08);
+  }
+
+  /* ── SECTION COMMON ── */
+  .bfy-section {
+    padding: 90px 20px;
+  }
+  .bfy-container {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .bfy-section-title {
+    text-align: center;
+    font-size: clamp(28px, 4vw, 44px);
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #fff;
+  }
+  .bfy-section-title .accent-pink { color: var(--pink); }
+  .bfy-section-title .accent-purple { color: var(--purple); }
+  .bfy-section-title .accent-orange { color: var(--orange); }
+  .bfy-section-title .accent-teal { color: var(--teal); }
+  .bfy-section-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 15px;
+    margin-bottom: 52px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* ── MODOS SECTION ── */
+  .bfy-modos {
+    background: var(--bg);
+  }
+  .bfy-modos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+  }
+  .bfy-modo-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    transition: border-color 0.3s, transform 0.3s;
+  }
+  .bfy-modo-card:hover {
+    border-color: rgba(155,93,229,0.35);
+    transform: translateY(-3px);
+  }
+  .bfy-modo-icon {
+    width: 40px; height: 40px;
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+    margin-bottom: 14px;
+  }
+  .bfy-modo-icon.purple { background: rgba(155,93,229,0.2); }
+  .bfy-modo-icon.pink   { background: rgba(232,70,124,0.2); }
+  .bfy-modo-icon.orange { background: rgba(244,132,95,0.2); }
+  .bfy-modo-card h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .bfy-modo-card p {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* ── PERFIL COGNITIVO ── */
+  .bfy-perfil {
+    background: var(--bg2);
+  }
+  .bfy-perfil-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+  @media (max-width: 768px) {
+    .bfy-perfil-grid { grid-template-columns: 1fr; }
+  }
+  .bfy-test-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px;
+  }
+  .bfy-test-card h4 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  .bfy-question {
+    margin-bottom: 18px;
+  }
+  .bfy-question p {
+    font-size: 13px;
+    color: var(--text-soft);
+    margin-bottom: 8px;
+  }
+  .bfy-radio-group {
+    display: flex; gap: 8px; flex-wrap: wrap;
+  }
+  .bfy-radio-btn {
+    padding: 5px 14px;
+    border-radius: 50px;
+    border: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--text-muted);
+    cursor: pointer;
+    background: transparent;
+    font-family: 'Inter', sans-serif;
+    transition: all 0.2s;
+  }
+  .bfy-radio-btn.sel {
+    background: rgba(232,70,124,0.15);
+    border-color: var(--pink);
+    color: var(--pink);
+  }
+  .bfy-btn-test {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 50px;
+    border: none;
+    background: linear-gradient(135deg, var(--pink), var(--orange));
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* stats right */
+  .bfy-stats-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px;
+  }
+  .bfy-stats-card h4 {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-size: 11px;
+  }
+  .bfy-stat-nums {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 24px;
+  }
+  .bfy-stat-num { text-align: center; }
+  .bfy-stat-num .num {
+    font-size: 36px; font-weight: 800;
+    font-family: 'Syne', sans-serif;
+  }
+  .bfy-stat-num .num.green { color: #4ecdc4; }
+  .bfy-stat-num .lbl {
+    font-size: 12px; color: var(--text-muted);
+    display: block; margin-top: 4px;
+  }
+  .bfy-progress-bar-wrap { margin-bottom: 12px; }
+  .bfy-progress-label {
+    display: flex; justify-content: space-between;
+    font-size: 12px; color: var(--text-muted);
+    margin-bottom: 6px;
+  }
+  .bfy-progress-track {
+    height: 6px;
+    background: rgba(255,255,255,0.07);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .bfy-progress-fill {
+    height: 100%;
+    border-radius: 10px;
+    background: linear-gradient(90deg, var(--purple), var(--pink));
+  }
+  .bfy-score-tags {
+    display: flex; gap: 6px; flex-wrap: wrap; margin-top: 14px;
+  }
+  .bfy-score-tag {
+    padding: 3px 10px;
+    border-radius: 50px;
+    font-size: 11px;
+    background: rgba(155,93,229,0.15);
+    color: var(--purple);
+    border: 1px solid rgba(155,93,229,0.3);
+  }
+
+  /* ── EXPERIENCIA VISUAL ── */
+  .bfy-visual {
+    background: var(--bg);
+  }
+  .bfy-visual-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+  @media (max-width: 900px) {
+    .bfy-visual-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 480px) {
+    .bfy-visual-grid { grid-template-columns: 1fr; }
+  }
+  .bfy-env-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 16px;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.3s, transform 0.3s;
+  }
+  .bfy-env-card:hover {
+    border-color: rgba(155,93,229,0.4);
+    transform: translateY(-2px);
+  }
+  .bfy-env-card .env-icon {
+    font-size: 28px; margin-bottom: 10px; display: block;
+  }
+  .bfy-env-card h5 {
+    font-size: 13px; font-weight: 700; margin-bottom: 4px;
+  }
+  .bfy-env-card p {
+    font-size: 11px; color: var(--text-muted);
+  }
+
+  /* Waveform visualizer */
+  .bfy-visualizer {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .bfy-vis-header {
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .bfy-vis-header span { font-size: 13px; color: var(--text-soft); font-weight: 600; }
+  .bfy-vis-controls { display: flex; gap: 8px; }
+  .bfy-vis-btn {
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: transparent;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; color: var(--text-muted);
+  }
+  .bfy-waveform {
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    height: 80px;
+    justify-content: center;
+  }
+  .bfy-bar {
+    flex: 1;
+    max-width: 8px;
+    background: linear-gradient(to top, var(--pink), var(--purple));
+    border-radius: 4px;
+    animation: wave 1.2s ease-in-out infinite alternate;
+  }
+  @keyframes wave {
+    from { opacity: 0.5; transform: scaleY(0.6); }
+    to   { opacity: 1;   transform: scaleY(1); }
+  }
+
+  /* ── COMUNIDAD ── */
+  .bfy-comunidad {
+    background: var(--bg2);
+  }
+  .bfy-com-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  @media (max-width: 768px) {
+    .bfy-com-grid { grid-template-columns: 1fr; }
+  }
+  .bfy-salas-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 24px;
+  }
+  .bfy-salas-card h4 {
+    font-size: 14px; font-weight: 700; margin-bottom: 16px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .bfy-sala-item {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .bfy-sala-item:last-child { border-bottom: none; }
+  .bfy-sala-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--pink);
+    margin-right: 10px;
+    flex-shrink: 0;
+  }
+  .bfy-sala-dot.green { background: #4ecdc4; }
+  .bfy-sala-dot.orange { background: var(--orange); }
+  .bfy-sala-dot.yellow { background: #f9c74f; }
+  .bfy-sala-name { font-size: 13px; color: var(--text-soft); flex: 1; }
+  .bfy-sala-count {
+    font-size: 12px; color: var(--text-muted);
+    display: flex; align-items: center; gap: 4px;
+  }
+
+  .bfy-ranking-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 24px;
+  }
+  .bfy-ranking-card h4 {
+    font-size: 14px; font-weight: 700; margin-bottom: 16px;
+  }
+  .bfy-rank-item {
+    display: flex; align-items: center; gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .bfy-rank-item:last-child { border-bottom: none; }
+  .bfy-rank-num {
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.07);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 700; flex-shrink: 0;
+  }
+  .bfy-rank-num.gold { background: rgba(249,199,79,0.2); color: #f9c74f; }
+  .bfy-rank-num.silver { background: rgba(255,255,255,0.12); color: #ccc; }
+  .bfy-rank-num.bronze { background: rgba(244,132,95,0.2); color: var(--orange); }
+  .bfy-rank-avatar {
+    width: 36px; height: 36px; border-radius: 50%;
+    flex-shrink: 0; font-size: 16px;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(155,93,229,0.15);
+  }
+  .bfy-rank-info { flex: 1; }
+  .bfy-rank-info .name { font-size: 13px; font-weight: 600; }
+  .bfy-rank-info .hrs { font-size: 11px; color: var(--text-muted); }
+  .bfy-rank-fire {
+    font-size: 18px;
+  }
+
+  /* ── PREMIUM ── */
+  .bfy-premium {
+    background: radial-gradient(ellipse 70% 50% at 50% 100%, rgba(155,93,229,0.25) 0%, transparent 70%), var(--bg);
+    text-align: center;
+  }
+  .bfy-premium-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin-bottom: 48px;
+    text-align: left;
+  }
+  .bfy-prem-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+  }
+  .bfy-prem-card .prem-icon {
+    font-size: 24px; margin-bottom: 12px; display: block;
+  }
+  .bfy-prem-card h4 {
+    font-size: 15px; font-weight: 700; margin-bottom: 8px;
+  }
+  .bfy-prem-card p {
+    font-size: 13px; color: var(--text-muted); line-height: 1.6;
+  }
+  .bfy-btn-premium {
+    background: linear-gradient(135deg, var(--pink), var(--purple));
+    color: #fff;
+    border: none;
+    padding: 16px 40px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 28px rgba(155,93,229,0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+    font-family: 'Inter', sans-serif;
+  }
+  .bfy-btn-premium:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 36px rgba(155,93,229,0.55);
+  }
+
+  /* ── APRENDE ── */
+  .bfy-aprende {
+    background: var(--bg2);
+  }
+  .bfy-aprende-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  @media (max-width: 640px) {
+    .bfy-aprende-grid { grid-template-columns: 1fr; }
+  }
+  .bfy-aprende-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    transition: border-color 0.3s;
+  }
+  .bfy-aprende-card:hover { border-color: rgba(155,93,229,0.3); }
+  .bfy-aprende-badge {
+    padding: 3px 10px;
+    border-radius: 50px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    flex-shrink: 0;
+    margin-bottom: 8px;
+    display: inline-block;
+  }
+  .bfy-aprende-badge.science { background: rgba(78,205,196,0.15); color: #4ecdc4; }
+  .bfy-aprende-badge.practice { background: rgba(232,70,124,0.15); color: var(--pink); }
+  .bfy-aprende-badge.wellness { background: rgba(249,199,79,0.15); color: #f9c74f; }
+  .bfy-aprende-badge.performance { background: rgba(155,93,229,0.15); color: var(--purple); }
+  .bfy-aprende-icon {
+    font-size: 22px; flex-shrink: 0; margin-top: 4px;
+  }
+  .bfy-aprende-text h5 {
+    font-size: 14px; font-weight: 700; margin-bottom: 6px; margin-top: 4px;
+  }
+  .bfy-aprende-text p {
+    font-size: 12px; color: var(--text-muted); line-height: 1.6;
+  }
+</style>
+
+<div class="beatify-wrap">
+
+  <!-- ════════════════════════════
+       1. HERO
+  ════════════════════════════ -->
+  <section class="bfy-hero bfy-section" id="inicio">
+    <div class="bfy-container" style="position:relative;z-index:1;">
+      <div class="bfy-avatar">🎵</div>
+      <h1>Beatify</h1>
+      <p class="bfy-hero-sub">Música que potencia tu mente</p>
+      <p class="bfy-hero-sub2">Entra en estado Flow · <span>Estudia</span> · <span>Concéntrate</span> · Crea</p>
+
+      <div class="bfy-btn-group">
+        <button class="bfy-btn-primary">▶ Comenzar ahora</button>
+        <button class="bfy-btn-secondary">✦ Explorar modos</button>
+      </div>
+
+      <div class="bfy-features-row">
+        <div class="bfy-feat-item">
+          <div class="bfy-feat-icon">🎧</div>
+          <span>Reproducción inteligente</span>
+        </div>
+        <div class="bfy-feat-item">
+          <div class="bfy-feat-icon">⚡</div>
+          <span>Fomenta impulso</span>
+        </div>
+        <div class="bfy-feat-item">
+          <div class="bfy-feat-icon">🧠</div>
+          <span>Ayuda a la motividad</span>
+        </div>
+        <div class="bfy-feat-item">
+          <div class="bfy-feat-icon">🌿</div>
+          <span>Goodbye estrés</span>
+        </div>
+      </div>
+
+      <div class="bfy-tags-row">
+        <span class="bfy-tag active">● Lluvia</span>
+        <span class="bfy-tag">Café</span>
+        <span class="bfy-tag">Al Bosque</span>
+        <span class="bfy-tag">Radio Anime</span>
+      </div>
+    </div>
+
+    <!-- Decorative waveform bars -->
+    <svg class="bfy-hero-wave" viewBox="0 0 1200 180" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <g fill="rgba(155,93,229,0.6)">
+        <rect x="20"  y="100" width="8" height="80"/>
+        <rect x="36"  y="80"  width="8" height="100"/>
+        <rect x="52"  y="60"  width="8" height="120"/>
+        <rect x="68"  y="90"  width="8" height="90"/>
+        <rect x="84"  y="40"  width="8" height="140"/>
+        <rect x="100" y="70"  width="8" height="110"/>
+        <rect x="116" y="50"  width="8" height="130"/>
+        <rect x="132" y="85"  width="8" height="95"/>
+        <rect x="148" y="30"  width="8" height="150"/>
+        <rect x="164" y="65"  width="8" height="115"/>
+        <rect x="180" y="55"  width="8" height="125"/>
+        <rect x="196" y="90"  width="8" height="90"/>
+        <rect x="212" y="45"  width="8" height="135"/>
+        <rect x="228" y="75"  width="8" height="105"/>
+        <rect x="244" y="60"  width="8" height="120"/>
+        <rect x="260" y="100" width="8" height="80"/>
+        <rect x="276" y="35"  width="8" height="145"/>
+        <rect x="292" y="70"  width="8" height="110"/>
+        <rect x="308" y="55"  width="8" height="125"/>
+        <rect x="324" y="80"  width="8" height="100"/>
+        <rect x="340" y="40"  width="8" height="140"/>
+        <rect x="356" y="65"  width="8" height="115"/>
+        <rect x="372" y="50"  width="8" height="130"/>
+        <rect x="388" y="90"  width="8" height="90"/>
+        <rect x="404" y="25"  width="8" height="155"/>
+        <rect x="420" y="60"  width="8" height="120"/>
+        <rect x="436" y="45"  width="8" height="135"/>
+        <rect x="452" y="85"  width="8" height="95"/>
+        <rect x="468" y="35"  width="8" height="145"/>
+        <rect x="484" y="70"  width="8" height="110"/>
+        <rect x="500" y="55"  width="8" height="125"/>
+        <rect x="516" y="90"  width="8" height="90"/>
+        <rect x="532" y="40"  width="8" height="140"/>
+        <rect x="548" y="20"  width="8" height="160"/>
+        <rect x="564" y="60"  width="8" height="120"/>
+        <rect x="580" y="50"  width="8" height="130"/>
+        <rect x="596" y="80"  width="8" height="100"/>
+        <rect x="612" y="30"  width="8" height="150"/>
+        <rect x="628" y="65"  width="8" height="115"/>
+        <rect x="644" y="45"  width="8" height="135"/>
+        <rect x="660" y="85"  width="8" height="95"/>
+        <rect x="676" y="55"  width="8" height="125"/>
+        <rect x="692" y="70"  width="8" height="110"/>
+        <rect x="708" y="40"  width="8" height="140"/>
+        <rect x="724" y="60"  width="8" height="120"/>
+        <rect x="740" y="90"  width="8" height="90"/>
+        <rect x="756" y="35"  width="8" height="145"/>
+        <rect x="772" y="55"  width="8" height="125"/>
+        <rect x="788" y="75"  width="8" height="105"/>
+        <rect x="804" y="45"  width="8" height="135"/>
+        <rect x="820" y="65"  width="8" height="115"/>
+        <rect x="836" y="80"  width="8" height="100"/>
+        <rect x="852" y="50"  width="8" height="130"/>
+        <rect x="868" y="30"  width="8" height="150"/>
+        <rect x="884" y="70"  width="8" height="110"/>
+        <rect x="900" y="55"  width="8" height="125"/>
+        <rect x="916" y="90"  width="8" height="90"/>
+        <rect x="932" y="40"  width="8" height="140"/>
+        <rect x="948" y="60"  width="8" height="120"/>
+        <rect x="964" y="45"  width="8" height="135"/>
+        <rect x="980" y="85"  width="8" height="95"/>
+        <rect x="996" y="35"  width="8" height="145"/>
+        <rect x="1012" y="65" width="8" height="115"/>
+        <rect x="1028" y="50" width="8" height="130"/>
+        <rect x="1044" y="80" width="8" height="100"/>
+        <rect x="1060" y="40" width="8" height="140"/>
+        <rect x="1076" y="70" width="8" height="110"/>
+        <rect x="1092" y="55" width="8" height="125"/>
+        <rect x="1108" y="90" width="8" height="90"/>
+        <rect x="1124" y="60" width="8" height="120"/>
+        <rect x="1140" y="45" width="8" height="135"/>
+        <rect x="1156" y="75" width="8" height="105"/>
+        <rect x="1172" y="100" width="8" height="80"/>
+      </g>
+    </svg>
+  </section>
+
+
+  <!-- ════════════════════════════
+       2. MODOS SEGÚN TU OBJETIVO
+  ════════════════════════════ -->
+  <section class="bfy-section bfy-modos" id="modos">
+    <div class="bfy-container">
+      <h2 class="bfy-section-title">Modos según tu <span class="accent-pink">objetivo</span></h2>
+      <p class="bfy-section-subtitle">Elige el ambiente sonoro perfecto para cada momento de tu día.</p>
+
+      <div class="bfy-modos-grid">
+        <div class="bfy-modo-card">
+          <div class="bfy-modo-icon purple">📚</div>
+          <h4>Estudio Profundo</h4>
+          <p>Música y sonidos ambientales diseñados específicamente para sesiones de estudio de alto nivel.</p>
+        </div>
+        <div class="bfy-modo-card">
+          <div class="bfy-modo-icon pink">🎯</div>
+          <h4>Concentración Extrema</h4>
+          <p>Aísla el distracciones externas con nuestra programación diseñada para máximo enfoque.</p>
+        </div>
+        <div class="bfy-modo-card">
+          <div class="bfy-modo-icon orange">✍️</div>
+          <h4>Escritura Creativa</h4>
+          <p>Sonidos que estimulan la imaginación y mantienen el flujo creativo durante horas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════
+       3. TU PERFIL COGNITIVO
+  ════════════════════════════ -->
+  <section class="bfy-section bfy-perfil" id="perfil">
+    <div class="bfy-container">
+      <h2 class="bfy-section-title">Tu <span class="accent-purple">Perfil Cognitivo</span></h2>
+      <p class="bfy-section-subtitle">Un test de 2-3 minutos que personaliza la experiencia musical según tu forma de pensar.</p>
+
+      <div class="bfy-perfil-grid">
+        <!-- Test card -->
+        <div class="bfy-test-card">
+          <h4>Test Inicial</h4>
+
+          <div class="bfy-question">
+            <p>¿Te distraes fácilmente?</p>
+            <div class="bfy-radio-group">
+              <button class="bfy-radio-btn">Sí</button>
+              <button class="bfy-radio-btn sel">A veces</button>
+              <button class="bfy-radio-btn">No</button>
+            </div>
+          </div>
+
+          <div class="bfy-question">
+            <p>¿Prefieres trabajar solo o en equipo?</p>
+            <div class="bfy-radio-group">
+              <button class="bfy-radio-btn sel">Solo</button>
+              <button class="bfy-radio-btn">Equipo</button>
+              <button class="bfy-radio-btn">Ambos</button>
+            </div>
+          </div>
+
+          <div class="bfy-question">
+            <p>¿Estudias de noche o de día?</p>
+            <div class="bfy-radio-group">
+              <button class="bfy-radio-btn">Noche</button>
+              <button class="bfy-radio-btn sel">Día</button>
+              <button class="bfy-radio-btn">Ambos</button>
+            </div>
+          </div>
+
+          <button class="bfy-btn-test">Hacer el test →</button>
+        </div>
+
+        <!-- Stats card -->
+        <div class="bfy-stats-card">
+          <h4>Estadísticas de progreso</h4>
+
+          <div class="bfy-stat-nums">
+            <div class="bfy-stat-num">
+              <div class="num green">+23%</div>
+              <span class="lbl">Mejora rendimiento</span>
+            </div>
+            <div class="bfy-stat-num">
+              <div class="num">12 días</div>
+              <span class="lbl">Racha actual</span>
+            </div>
+          </div>
+
+          <div class="bfy-progress-bar-wrap">
+            <div class="bfy-progress-label">
+              <span>Rendimiento semanal</span>
+              <span>78%</span>
+            </div>
+            <div class="bfy-progress-track">
+              <div class="bfy-progress-fill" style="width:78%"></div>
+            </div>
+          </div>
+
+          <div class="bfy-score-tags">
+            <span class="bfy-score-tag">Concentración</span>
+            <span class="bfy-score-tag">Memoria</span>
+            <span class="bfy-score-tag">Creatividad</span>
+            <span class="bfy-score-tag">Productividad</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════
+       4. EXPERIENCIA VISUAL INMERSIVA
+  ════════════════════════════ -->
+  <section class="bfy-section bfy-visual" id="visual">
+    <div class="bfy-container">
+      <h2 class="bfy-section-title">Experiencia <span class="accent-teal">Visual Inmersiva</span></h2>
+      <p class="bfy-section-subtitle">Fondos animados y visualizadores reactivos al audio que transforman tu espacio de estudio.</p>
+
+      <div class="bfy-visual-grid">
+        <div class="bfy-env-card">
+          <span class="env-icon">🏠</span>
+          <h5>Habitación minimalista</h5>
+          <p>Espacio zen y minimalista</p>
+        </div>
+        <div class="bfy-env-card">
+          <span class="env-icon">📚</span>
+          <h5>Biblioteca futurista</h5>
+          <p>Ambiente de alta concentración</p>
+        </div>
+        <div class="bfy-env-card">
+          <span class="env-icon">🌿</span>
+          <h5>Naturaleza tranquila</h5>
+          <p>Bosques y paisajes relajantes</p>
+        </div>
+        <div class="bfy-env-card">
+          <span class="env-icon">🌃</span>
+          <h5>Café nocturno</h5>
+          <p>Luces cálidas y ruido ambiental</p>
+        </div>
+      </div>
+
+      <!-- Waveform visualizer -->
+      <div class="bfy-visualizer">
+        <div class="bfy-vis-header">
+          <span>🎵 Visualizador de Audio</span>
+          <div class="bfy-vis-controls">
+            <button class="bfy-vis-btn">⏮</button>
+            <button class="bfy-vis-btn" style="background:rgba(232,70,124,0.2);border-color:var(--pink);color:var(--pink);">⏸</button>
+            <button class="bfy-vis-btn">⏭</button>
+          </div>
+        </div>
+        <div class="bfy-waveform" id="bfy-waveform">
+          <!-- Bars generated by JS below -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════
+       5. COMUNIDAD Y MOTIVACIÓN
+  ════════════════════════════ -->
+  <section class="bfy-section bfy-comunidad" id="comunidad">
+    <div class="bfy-container">
+      <h2 class="bfy-section-title"><span class="accent-pink">Comunidad</span> y Motivación</h2>
+      <p class="bfy-section-subtitle">Estudia acompañado. Salas en vivo, chats silenciosos y rankings amistosos.</p>
+
+      <div class="bfy-com-grid">
+        <!-- Salas -->
+        <div class="bfy-salas-card">
+          <h4>🟢 Salas de Estudio en Vivo</h4>
+
+          <div class="bfy-sala-item">
+            <div class="bfy-sala-dot"></div>
+            <span class="bfy-sala-name">Sala de Estudio General</span>
+            <span class="bfy-sala-count">👤 249</span>
+          </div>
+          <div class="bfy-sala-item">
+            <div class="bfy-sala-dot green"></div>
+            <span class="bfy-sala-name">Concentración Máxima</span>
+            <span class="bfy-sala-count">👤 84</span>
+          </div>
+          <div class="bfy-sala-item">
+            <div class="bfy-sala-dot orange"></div>
+            <span class="bfy-sala-name">Factura & Creatividad</span>
+            <span class="bfy-sala-count">👤 44</span>
+          </div>
+          <div class="bfy-sala-item">
+            <div class="bfy-sala-dot yellow"></div>
+            <span class="bfy-sala-name">Exámenes Finais 🔥</span>
+            <span class="bfy-sala-count">👤 40</span>
+          </div>
+        </div>
+
+        <!-- Ranking -->
+        <div class="bfy-ranking-card">
+          <h4>🏆 Top Semanal</h4>
+
+          <div class="bfy-rank-item">
+            <div class="bfy-rank-num gold">1</div>
+            <div class="bfy-rank-avatar">😊</div>
+            <div class="bfy-rank-info">
+              <div class="name">Carlos M.</div>
+              <div class="hrs">38 horas esta semana</div>
+            </div>
+            <span class="bfy-rank-fire">🔥</span>
+          </div>
+          <div class="bfy-rank-item">
+            <div class="bfy-rank-num silver">2</div>
+            <div class="bfy-rank-avatar">🧑</div>
+            <div class="bfy-rank-info">
+              <div class="name">Carlos R.</div>
+              <div class="hrs">32 horas esta semana</div>
+            </div>
+            <span class="bfy-rank-fire">⚡</span>
+          </div>
+          <div class="bfy-rank-item">
+            <div class="bfy-rank-num bronze">3</div>
+            <div class="bfy-rank-avatar">👩</div>
+            <div class="bfy-rank-info">
+              <div class="name">Ana L.</div>
+              <div class="hrs">28 horas esta semana</div>
+            </div>
+            <span class="bfy-rank-fire">✨</span>
+          </div>
+
+          <p style="font-size:12px;color:var(--text-muted);margin-top:14px;text-align:center;">
+            145 usuarios concentrados en vivo
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════
+       6. DESBLOQUEA TODO EL POTENCIAL (PREMIUM)
+  ════════════════════════════ -->
+  <section class="bfy-section bfy-premium" id="premium">
+    <div class="bfy-container">
+      <h2 class="bfy-section-title">Desbloquea todo el <span class="accent-pink">potencial</span></h2>
+      <p class="bfy-section-subtitle">Funciones avanzadas para quienes buscan el máximo rendimiento mental.</p>
+
+      <div class="bfy-premium-cards">
+        <div class="bfy-prem-card">
+          <span class="prem-icon">🎼</span>
+          <h4>Música Adaptativa</h4>
+          <p>El audio se adapta en tiempo real a tu nivel de concentración según el ritmo de tu teclado.</p>
+        </div>
+        <div class="bfy-prem-card">
+          <span class="prem-icon">🍅</span>
+          <h4>Modo Focus Buzsit</h4>
+          <p>Sesiones Pomodoro con curación sonora adaptativa durante el trabajo y los descansos.</p>
+        </div>
+      </div>
+
+      <button class="bfy-btn-premium">✦ Obtener Premium</button>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════
+       7. APRENDE Y MEJORA
+  ════════════════════════════ -->
+  <section class="bfy-section bfy-aprende" id="aprende">
+    <div class="bfy-container">
+      <h2 class="bfy-section-title">Aprende y <span class="accent-pink">mejora</span></h2>
+      <p class="bfy-section-subtitle">Recursos basados en ciencia para potenciar tu rendimiento cognitivo.</p>
+
+      <div class="bfy-aprende-grid">
+        <div class="bfy-aprende-card">
+          <div class="bfy-aprende-icon">🧠</div>
+          <div class="bfy-aprende-text">
+            <span class="bfy-aprende-badge science">Ciencia</span>
+            <h5>Neurociencia del enfoque</h5>
+            <p>Descubre cómo la música afecta a tu cerebro y potencia tus capacidades cognitivas.</p>
+          </div>
+        </div>
+        <div class="bfy-aprende-card">
+          <div class="bfy-aprende-icon">⏱️</div>
+          <div class="bfy-aprende-text">
+            <span class="bfy-aprende-badge practice">Práctica</span>
+            <h5>Técnicas de estudio efectivas</h5>
+            <p>Métodos probados para maximizar la retención y el aprendizaje en menos tiempo.</p>
+          </div>
+        </div>
+        <div class="bfy-aprende-card">
+          <div class="bfy-aprende-icon">🌱</div>
+          <div class="bfy-aprende-text">
+            <span class="bfy-aprende-badge wellness">Bienestar</span>
+            <h5>Beneficios de la música</h5>
+            <p>Explora los efectos terapéuticos de la música en el estado anímico y el bienestar.</p>
+          </div>
+        </div>
+        <div class="bfy-aprende-card">
+          <div class="bfy-aprende-icon">⚡</div>
+          <div class="bfy-aprende-text">
+            <span class="bfy-aprende-badge performance">Rendimiento</span>
+            <h5>Atletas de alto rendimiento</h5>
+            <p>Técnicas que usan los mejores para mantener concentración bajo presión.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /beatify-wrap -->
+
+
+<!-- ── WAVEFORM JS ── -->
+<script>
+(function(){
+  var el = document.getElementById('bfy-waveform');
+  if (!el) return;
+  var heights = [40,65,85,50,90,70,55,80,45,100,60,75,40,95,65,55,80,45,70,90,50,85,60,75,40,100,65,55,80,50,90,70,45,85,60];
+  heights.forEach(function(h, i){
+    var bar = document.createElement('div');
+    bar.className = 'bfy-bar';
+    bar.style.height = h + '%';
+    bar.style.animationDelay = (i * 0.06) + 's';
+    bar.style.animationDuration = (0.9 + Math.random() * 0.6) + 's';
+    el.appendChild(bar);
+  });
+})();
+</script>
